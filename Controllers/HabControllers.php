@@ -85,10 +85,10 @@ class HabControllers {
         require 'Formulaires (vues)/Habilitation/Form_Hab_Supprimer.php';
     }
 
-    /*private function redirectToList(): void {
-        header('Location: index.php?controller=habilitation&action=liste');
-        exit;
-    }*/
+    // private function redirectToList(): void {
+    //     header('Location: index.php?controller=habilitation&action=liste');
+    //     exit;
+    // }
 
     private function checkTokenOrDie(): void {
         $sessionToken = $_SESSION['csrf_token'] ?? '';
